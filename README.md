@@ -69,7 +69,7 @@ SD-WAN-Hybrid-Lab/
 │       ├── topology.png             # GNS3 full topology diagram
 │       └── fortimanager-dashboard.png
 │
-├── GNS3 project files/              # (gitignored — see note below)
+├── GNS3 project files/            
 │   ├── CH5-LAB.gns3
 │   └── project-files/
 │       ├── builtin/
