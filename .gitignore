@@ -1,5 +1,5 @@
 # GNS3 project files (trop lourds pour GitHub)
-*.gns3
+# Le fichier .gns3 (topologie, léger) est volontairement gardé.
 project-files/
 *.qcow2
 *.qcow
