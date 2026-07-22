@@ -1,0 +1,28 @@
+# GNS3 project files (trop lourds pour GitHub)
+*.gns3
+project-files/
+*.qcow2
+*.qcow
+*.img
+*.iso
+*.kvm
+*.vmdk
+*.ova
+*.pcap
+*.cap
+
+# Fortinet VM images
+FGT_VM*/
+FMG_VM*/
+FAZ_VM*/
+*.gns3a
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp
+*.tmp
+*.bak
+*.swp
